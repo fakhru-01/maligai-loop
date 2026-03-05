@@ -1,0 +1,88 @@
+/* Maligai Loop Custom Theme */
+:root {
+  /* Brand Colors */
+  --maligai-maroon: #7B1E3A;
+  --maligai-yellow: #F4B400;
+  --maligai-green: #2E7D32;
+  --maligai-offwhite: #FDF6E3;
+  --maligai-maroon-dark: #5A1529;
+  --maligai-yellow-light: #FFF8E1;
+  --maligai-green-light: #E8F5E9;
+  
+  /* Shadows */
+  --shadow-soft: 0 2px 8px rgba(123, 30, 58, 0.08);
+  --shadow-medium: 0 4px 16px rgba(123, 30, 58, 0.12);
+  --shadow-strong: 0 8px 24px rgba(123, 30, 58, 0.16);
+  
+  /* Border Radius */
+  --radius-maligai: 14px;
+  --radius-maligai-sm: 8px;
+  --radius-maligai-lg: 20px;
+}
+
+@layer utilities {
+  .bg-maligai-maroon {
+    background-color: var(--maligai-maroon);
+  }
+  
+  .bg-maligai-yellow {
+    background-color: var(--maligai-yellow);
+  }
+  
+  .bg-maligai-green {
+    background-color: var(--maligai-green);
+  }
+  
+  .bg-maligai-offwhite {
+    background-color: var(--maligai-offwhite);
+  }
+  
+  .text-maligai-maroon {
+    color: var(--maligai-maroon);
+  }
+  
+  .text-maligai-yellow {
+    color: var(--maligai-yellow);
+  }
+  
+  .text-maligai-green {
+    color: var(--maligai-green);
+  }
+  
+  .border-maligai-maroon {
+    border-color: var(--maligai-maroon);
+  }
+  
+  .shadow-maligai {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-maligai-md {
+    box-shadow: var(--shadow-medium);
+  }
+  
+  .shadow-maligai-lg {
+    box-shadow: var(--shadow-strong);
+  }
+  
+  .rounded-maligai {
+    border-radius: var(--radius-maligai);
+  }
+  
+  .rounded-maligai-sm {
+    border-radius: var(--radius-maligai-sm);
+  }
+  
+  .rounded-maligai-lg {
+    border-radius: var(--radius-maligai-lg);
+  }
+}
+
+/* Tamil font support - using system fonts for Tamil */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans Tamil', sans-serif;
+}
+
+.tamil-text {
+  font-family: 'Noto Sans Tamil', -apple-system, BlinkMacSystemFont, sans-serif;
+}
